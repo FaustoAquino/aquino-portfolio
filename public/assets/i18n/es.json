@@ -1,0 +1,78 @@
+{
+  "NAV": {
+    "EXPERIENCE": "Experiencia",
+    "EDUCATION": "Educación",
+    "SKILLS": "Habilidades"
+  },
+  "PROFILE": {
+    "NAME": "Alfonso Fausto Aquino",
+    "ROLE": "Desarrollador de Software",
+    "SUMMARY_P1": "<span class='font-semibold text-gray-800 dark:text-neutral-200'>Ingeniero de Sistemas</span> con más de 3 años de experiencia diseñando e implementando <span class='font-medium'>soluciones escalables</span>. Mi especialidad principal reside en <span class='font-semibold text-gray-800 dark:text-neutral-200'>Angular, .NET Core y SQL Server</span>, con una trayectoria comprobada en <span class='font-medium'>arquitecturas de N-capas</span> e integraciones en la nube (<span class='font-medium'>AWS S3, Glacier</span>). Me especializo en la <span class='font-medium'>optimización de APIs</span> y la automatización de procesos bajo entornos <span class='font-medium'>Agile/Scrum</span>, impulsando el despliegue continuo mediante <span class='font-semibold text-gray-800 dark:text-neutral-200'>Azure DevOps</span>.",
+    "SUMMARY_P2": "Soy un profesional <span class='font-medium'>autodidacta y proactivo</span>, comprometido con la excelencia técnica y con aportar valor estratégico a través de una colaboración efectiva en equipo."
+  },
+  "EXPERIENCE": {
+    "TITLE": "Experiencia Profesional",
+    "ITEMS": [
+      {
+        "PERIOD": "Jun 2025 - Actualidad",
+        "ROLE": "Importadora D&L - Desarrollador de Software Full Stack",
+        "DETAILS": [
+          "Desarrollo de módulos usando Angular, .NET Core y SQL Server aplicando Clean Architecture.",
+          "Optimización de consultas SQL y migración a LINQ.",
+          "Implementación de logging utilizando WatchDog.",
+          "Gestión de infraestructura cloud para almacenamiento con Azure Blob Storage."
+        ]
+      },
+      {
+        "PERIOD": "Oct 2022 - May 2025",
+        "ROLE": "IATec - Desarrollador de Software Full Stack",
+        "DETAILS": [
+          "Desarrollo y mejora de módulos, pantallas y funcionalidades del sistema utilizando Angular, .NET Core y SQL Server.",
+          "Implementación de URLs temporales de Amazon S3 para una gestión segura de archivos.",
+          "Integración de procesos con AWS Glacier, incluyendo carga de archivos para suspensión y posterior recuperación.",
+          "Desarrollo de servicios para envío de archivos XML con datos estructurados hacia componentes y sistemas externos.",
+          "Desarrollo de CRUDs completos y funcionalidades end-to-end, desde el front-end hasta la API y la base de datos."
+        ]
+      }
+    ]
+  },
+  "EDUCATION": {
+    "TITLE": "Formación Académica",
+    "ITEMS": [
+      {
+        "PERIOD": "2016 - 2022",
+        "DEGREE": "Licenciatura en Ingeniería de Sistemas",
+        "INSTITUTION": "Universidad Adventista de Bolivia"
+      },
+      {
+        "PERIOD": "2025",
+        "DEGREE": "Diplomado en Educación Superior",
+        "INSTITUTION": "Universidad Pública de El Alto"
+      }
+    ]
+  },
+  "COURSES": {
+    "TITLE": "Cursos y Certificaciones",
+    "ITEMS": [
+      "Microservicios con NestJS y Docker - Innova Code",
+      "Universidad Java - De Cero a Experto (+156 hrs) - Udemy",
+      "Análisis y Visualización de Datos con Python: Pandas y Matplotlib - Udemy",
+      "React JS (Intermedio) - CENEFCO",
+      "Desarrollo de APIs con FastAPI y Python - Udemy",
+      "Excel Universitario (Básico, Intermedio y Avanzado) - Udemy"
+    ]
+  },
+  "SKILLS": {
+    "TITLE": "Habilidades",
+    "DEVELOPMENT_LABEL": "Desarrollo:",
+    "SOFT_LABEL": "Habilidades blandas:",
+    "SOFT": {
+      "ITEMS": [
+        "Comunicación efectiva",
+        "Resolución de problemas",
+        "Trabajo en equipo",
+        "Gestión del tiempo"
+      ]
+    }
+  }
+}

@@ -13,13 +13,9 @@
                         font-family="Inter, sans-serif">
                         facusoft
                     </text>
-
                 </svg>
             </a>
-
-            <div class="ms-1 sm:ms-2">
-
-            </div>
+            <div class="ms-1 sm:ms-2"></div>
             <div class="md:hidden">
                 <button type="button"
                     class="hs-collapse-toggle flex justify-center items-center size-9.5 border border-gray-200 text-gray-500 rounded-full hover:bg-gray-200 focus:outline-hidden focus:bg-gray-200 dark:border-neutral-700 dark:text-neutral-400 dark:hover:bg-neutral-700 dark:focus:bg-neutral-700"
@@ -49,11 +45,27 @@
             <div
                 class="flex flex-col md:flex-row md:items-center md:justify-end gap-2 md:gap-3 mt-3 md:mt-0 py-2 md:py-0 md:ps-7">
                 <a class="py-0.5 md:py-3 px-4 md:px-1 border-s-2 md:border-s-0 md:border-b-2 border-gray-800 font-medium text-gray-800 hover:text-gray-800 focus:outline-hidden dark:border-neutral-200 dark:text-neutral-200 dark:hover:text-neutral-200"
-                    href="#experience" aria-current="page">Experiencia</a>
+                    href="#experience" aria-current="page">
+                    {{ 'NAV.EXPERIENCE' | translate }}
+                </a>
                 <a class="py-0.5 md:py-3 px-4 md:px-2 border-s-2 md:border-s-0 md:border-b-2 border-transparent text-gray-500 hover:text-gray-800 focus:outline-hidden dark:text-neutral-400 dark:hover:text-neutral-200"
-                    href="#education">Educación</a>
+                    href="#education">
+                    {{ 'NAV.EDUCATION' | translate }}
+                </a>
                 <a class="py-0.5 md:py-3 px-4 md:px-2 border-s-2 md:border-s-0 md:border-b-2 border-transparent text-gray-500 hover:text-gray-800 focus:outline-hidden dark:text-neutral-400 dark:hover:text-neutral-200"
-                    href="#skills">Habilidades</a>
+                    href="#skills">
+                    {{ 'NAV.SKILLS' | translate }}
+                </a>
+                <div
+                    class="flex items-center gap-x-1.5 ms-2 md:ms-4 ps-2 md:ps-4 border-s border-gray-200 dark:border-neutral-700">
+                    <button (click)="switchLang('es')"
+                        class="text-[10px] font-bold py-1 px-2 rounded-md transition-colors hover:bg-gray-100 dark:hover:bg-neutral-800"
+                        [class.text-blue-600]="currentLang === 'es'">ES</button>
+                    <span class="text-gray-300 dark:text-neutral-700">|</span>
+                    <button (click)="switchLang('en')"
+                        class="text-[10px] font-bold py-1 px-2 rounded-md transition-colors hover:bg-gray-100 dark:hover:bg-neutral-800"
+                        [class.text-blue-600]="currentLang === 'en'">EN</button>
+                </div>
             </div>
         </div>
     </nav>

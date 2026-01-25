@@ -1,6 +1,6 @@
 <div class="mt-5 sm:mt-9">
     <h2 class="mb-5 font-medium text-gray-800 dark:text-neutral-200">
-        Formación Académica
+       {{ 'EDUCATION.TITLE' | translate }}
     </h2>
     <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="education">
         <div class="p-4 border border-gray-200 rounded-lg dark:border-neutral-700">
@@ -10,11 +10,11 @@
             </h3>
 
             <p class="font-semibold text-sm text-gray-800 dark:text-neutral-200">
-                Licenciatura en Ingenieria de Sistemas
+                 {{ 'EDUCATION.ITEMS.0.DEGREE' | translate }}
             </p>
 
             <p class="mt-1 text-sm text-gray-600 dark:text-neutral-400">
-                Universidad Adventista de Bolivia
+                {{ 'EDUCATION.ITEMS.0.INSTITUTION' | translate }}
             </p>
         </div>
 
@@ -26,11 +26,11 @@
             </h3>
 
             <p class="font-semibold text-sm text-gray-800 dark:text-neutral-200">
-                Diplomado en Educación Superior
+                {{ 'EDUCATION.ITEMS.1.DEGREE' | translate }}
             </p>
 
             <p class="mt-1 text-sm text-gray-600 dark:text-neutral-400">
-                Universidad Pública de El Alto
+                {{ 'EDUCATION.ITEMS.1.INSTITUTION' | translate }}
             </p>
         </div>
     </div>

@@ -1,11 +1,13 @@
 <div class="mt-5 sm:mt-9">
   <h2 class="mb-5 font-medium text-gray-800 dark:text-neutral-200">
-    Habilidades
+    {{ 'SKILLS.TITLE' | translate }}
   </h2>
   <div class="space-y-3" id="skills">
     <dl class="flex flex-col sm:flex-row gap-1">
       <dt class="min-w-40">
-        <span class="block text-sm text-gray-500 dark:text-neutral-500">Desarrollo:</span>
+        <span class="block text-sm text-gray-500 dark:text-neutral-500">
+          {{ 'SKILLS.DEVELOPMENT_LABEL' | translate }}
+        </span>
       </dt>
       <dd>
         <ul>
@@ -112,21 +114,23 @@
 
     <dl class="flex flex-col sm:flex-row gap-1">
       <dt class="min-w-40">
-        <span class="block text-sm text-gray-500 dark:text-neutral-500">Habilidades Blandas:</span>
+        <span class="block text-sm text-gray-500 dark:text-neutral-500">
+          {{ 'SKILLS.SOFT_LABEL' | translate }}
+        </span>
       </dt>
       <dd>
         <ul>
           <li class="me-1 after:content-[','] inline-flex items-center text-sm text-gray-800 dark:text-neutral-200">
-            Comunicación efectiva
+            {{ 'SKILLS.SOFT.ITEMS.0' | translate }}
           </li>
           <li class="me-1 after:content-[','] inline-flex items-center text-sm text-gray-800 dark:text-neutral-200">
-            Resolución de problemas
+            {{ 'SKILLS.SOFT.ITEMS.1' | translate }}
           </li>
           <li class="me-1 after:content-[','] inline-flex items-center text-sm text-gray-800 dark:text-neutral-200">
-            Trabajo en equipo
+            {{ 'SKILLS.SOFT.ITEMS.2' | translate }}
           </li>
           <li class="me-1 inline-flex items-center text-sm text-gray-800 dark:text-neutral-200">
-            Gestión del tiempo.
+            {{ 'SKILLS.SOFT.ITEMS.3' | translate }}
           </li>
         </ul>
       </dd>
