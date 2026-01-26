@@ -1,7 +1,6 @@
-  [build]
-# base = "my-portfolio"
+[build]
   command = "ng build"
-  publish = "dist/my-portfolio"
+  publish = "dist/my-portfolio/browser"
 
 [[redirects]]
   from = "/*"
