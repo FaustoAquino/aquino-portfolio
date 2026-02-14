@@ -7,8 +7,7 @@
   "PROFILE": {
     "NAME": "Alfonso Fausto Aquino",
     "ROLE": "Software Developer",
-    "SUMMARY_P1": "<span class='font-semibold text-gray-800 dark:text-neutral-200'>Systems Engineer</span> with over 3 years of experience designing and implementing <span class='font-medium'>scalable solutions</span>. My core expertise lies in <span class='font-semibold text-gray-800 dark:text-neutral-200'>Angular, .NET Core, and SQL Server</span>, with a proven track record in <span class='font-medium'>N-tier architectures</span> and cloud integrations (<span class='font-medium'>AWS S3, Glacier</span>). I specialize in <span class='font-medium'>API optimization</span> and process automation within <span class='font-medium'>Agile/Scrum</span> environments, driving continuous deployment through <span class='font-semibold text-gray-800 dark:text-neutral-200'>Azure DevOps</span>.",
-    "SUMMARY_P2": "I am a <span class='font-medium'>self-taught and proactive</span> professional, committed to technical excellence and delivering strategic value through effective team collaboration."
+    "SUMMARY_P1": "<span class='font-semibold text-gray-800 dark:text-neutral-200'>Systems Engineer</span> with experience in software development using <span class='font-semibold text-gray-800 dark:text-neutral-200'>Angular, .NET Core y SQL Server.</span> I have participated in the design and implementation of <span class='font-medium'>scalable solutions</span> based on <span class='font-medium'>layered architectures,</span> integrating cloud services such as <span class='font-medium'>AWS and Azure</span>. I focus on continuous improvement, best development practices, and collaborative work in <span class='font-medium'>Agile/Scrum.</span> environments"
   },
   "EXPERIENCE": {
     "TITLE": "Professional Experience",

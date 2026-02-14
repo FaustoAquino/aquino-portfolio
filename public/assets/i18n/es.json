@@ -7,8 +7,7 @@
   "PROFILE": {
     "NAME": "Alfonso Fausto Aquino",
     "ROLE": "Desarrollador de Software",
-    "SUMMARY_P1": "<span class='font-semibold text-gray-800 dark:text-neutral-200'>Ingeniero de Sistemas</span> con más de 3 años de experiencia diseñando e implementando <span class='font-medium'>soluciones escalables</span>. Mi especialidad principal reside en <span class='font-semibold text-gray-800 dark:text-neutral-200'>Angular, .NET Core y SQL Server</span>, con una trayectoria comprobada en <span class='font-medium'>arquitecturas de N-capas</span> e integraciones en la nube (<span class='font-medium'>AWS S3, Glacier</span>). Me especializo en la <span class='font-medium'>optimización de APIs</span> y la automatización de procesos bajo entornos <span class='font-medium'>Agile/Scrum</span>, impulsando el despliegue continuo mediante <span class='font-semibold text-gray-800 dark:text-neutral-200'>Azure DevOps</span>.",
-    "SUMMARY_P2": "Soy un profesional <span class='font-medium'>autodidacta y proactivo</span>, comprometido con la excelencia técnica y con aportar valor estratégico a través de una colaboración efectiva en equipo."
+    "SUMMARY_P1": "<span class='font-semibold text-gray-800 dark:text-neutral-200'>Ingeniero de Sistemas</span> con experiencia en desarrollo web utilizando <span class='font-semibold text-gray-800 dark:text-neutral-200'>Angular, .NET Core y SQL Server.</span> He participado en el diseño e implmentación de <span class='font-medium'>soluciones escalables</span> bajo <span class='font-medium'>arquitecturas en capas,</span> integrando servicios en la nube como <span class='font-medium'>AWS y Azure</span>. Me enfoco en la mejora continua, buenas prácticas de desarrollo y trabajo colaborativo en entornos <span class='font-medium'>Agile/Scrum.</span>"
   },
   "EXPERIENCE": {
     "TITLE": "Experiencia Profesional",
